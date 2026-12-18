@@ -1,6 +1,6 @@
 # Dare Clement, O.
 ### MarTech, Cloud & Systems Architect | Google Cloud Platform · Zero-Trust Data & AI Infrastructure · FinOps
-📍 **Helsinki, Finland** (`europe-north1` Sovereign EU Cloud) · 🌐 [Portfolio (`uncledrey.com`)](https://uncledrey.com) · 💼 [LinkedIn](https://https://linkedin.com/in/uncledrey007)
+📍 **Helsinki, Finland** (`europe-north1` Sovereign EU Cloud) · 🌐 [Portfolio (`uncledrey.com`)](https://uncledrey.com) · 💼 [LinkedIn](https://www.linkedin.com/in/uncledrey007/)
 
 ---
 
